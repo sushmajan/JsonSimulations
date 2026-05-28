@@ -1,0 +1,1 @@
+[{"alert_type": "hdtv_alert", "show_turnout_timer": 1, "alert_time": 1755763521, "alert_expiration": 1755763641, "alert_area": "DISPATCH TIME: 09:09\nIncident: 39252483\n\n\nType: Unknown Incident Type (STRUCT)\n\nAddress: 715 Peachtree St NE\n\n\nUnits Dispatched:\nE140-1 \n\n\n", "map_url": "https://10.87.33.1/map.png", "units": [{"unit": "ATX TESTING ", "color": 1}]}]
